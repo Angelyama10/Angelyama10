@@ -1,16 +1,18 @@
-## Hi there 👋
+## 👋 Hola, soy Ángel Yama
 
-<!--
-**Angelyama10/Angelyama10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desarrollador Frontend  
+🚀 React | TypeScript | JavaScript | CSS  
+🎨 Diseño de interfaces con Figma  
+📱 Desarrollo de aplicaciones web y móviles  
 
-Here are some ideas to get you started:
+## 🔧 Tecnologías
+- React, TypeScript, JavaScript
+- HTML5, CSS3, Responsive Design
+- Consumo de APIs REST
+- Figma (UI/UX)
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Proyectos destacados
+- 🩺 **MiSalud** – Aplicación web con React + consumo de API
+- 🔔 Sistema de notificaciones dinámicas
+- 📱 App Android desarrollada desde cero
